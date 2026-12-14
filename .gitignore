@@ -1,0 +1,13 @@
+/target/
+
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
