@@ -45,7 +45,7 @@ Database connection credentials are configured using the `DB_PASSWORD` environme
 ## Internship
 **Organization:** CodTech IT Solutions  
 **Project:** Project Management Dashboard  
-**Intern ID:** [Add Your Intern ID Here]
+**Intern ID:** CIS903
 
 ---
 Developed as part of the CodTech Internship Program.
